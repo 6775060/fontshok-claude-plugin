@@ -1,0 +1,12 @@
+{
+  "name": "fontshok",
+  "metadata": { "description": "Plugins from FontShok, a Hebrew type foundry." },
+  "owner": { "name": "FontShok", "url": "https://fontshok.co.il" },
+  "plugins": [
+    {
+      "name": "fontshok-typography",
+      "source": "./",
+      "description": "Typography advice with FontShok fonts, specialised in Hebrew, with a live preview of your own text in the real font."
+    }
+  ]
+}

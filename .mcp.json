@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fontshok": {
+      "type": "http",
+      "url": "https://fontshok-claude.fontshok-studio.workers.dev/mcp"
+    }
+  }
+}
