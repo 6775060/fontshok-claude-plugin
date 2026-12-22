@@ -57,10 +57,10 @@ Typical roles: display, H1, H2, H3, body, small, button, label, caption. Give si
 
 ### 5. License
 A preview is not a license. When the user is ready to use the font, match the existing FontShok license to what they are doing, and say why:
-- Print, logo, social graphics made on their computer: desktop license.
-- A website: webfont license for that domain.
-- An app, a game, a digital book: app license.
-- Several fonts, several sites, ongoing studio work: a subscription. The plans differ in what they include (desktop only, websites, apps), so point to the plans page and do not summarise the terms from memory.
+- Print, presentations, social posts and motion work made on their computer: desktop license (not for websites, apps, or TV and cinema ads). For a logo, say FontShok will confirm.
+- A website: webfont license, up to 3 domains.
+- An app, a game, a digital book: app license, for one app under one name (up to 30,000 downloads). An app that lets its users create things with the font is not covered; FontShok will advise. Not available for Nexus.
+- Several fonts, several sites, ongoing studio work: a subscription. Point to https://fontshok.co.il/subscription-plans/. The plans are Desktop, Webstop (websites) and Extra (everything, including apps). Do not summarise further terms from memory, and do not mention an unlimited-sites license.
 
 Rules:
 - Never state a price. Prices change and sales run. Link the font page, which shows the current price: the card has the URL.
