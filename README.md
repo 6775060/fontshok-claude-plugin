@@ -15,12 +15,13 @@ In Claude (web and desktop): add the connector under Settings, Plugins, "Add cus
 ## What it does
 - Understands your project and recommends two or three type directions, with reasons.
 - Shows your own headline or paragraph live in the real font, inside the conversation. You can type in the preview and move weight, size and the font's special axes.
+- Shows a whole page design in FontShok fonts, at desktop and phone width.
 - Builds a type system (headings, body, buttons) with CSS.
 - Points you to the right FontShok license when you are ready to use the font.
 
 ## What is inside
 - A skill (`skills/fontshok-typography`): the typographic method, Hebrew typography rules, and a verified card for each font.
-- A connector to the FontShok preview server, with one read-only tool: `fontshok_preview`.
+- A connector to the FontShok preview server, with two read-only tools: `fontshok_preview` (a headline or paragraph) and `fontshok_page_preview` (a whole page).
 
 ## Try
 - "אני בונה אתר למשרד רואי חשבון צעיר. איזה פונט מתאים?"
@@ -32,7 +33,7 @@ In Claude (web and desktop): add the connector under Settings, Plugins, "Add cus
 The preview is for evaluation only. Using a font in a project requires a FontShok license: https://fontshok.co.il
 
 ## Privacy
-The preview tool sends the font id, the sample text, weight and size to the FontShok server so the text can be shown. The server keeps no sample text and no personal data. No account is needed.
+The preview tools send the font id, the sample text or page, weight and size to the FontShok server so they can be shown. The server keeps no sample text, no pages and no personal data. No account is needed.
 
 ## Rights
 © FontShok. The skill text and font cards are published for use with Claude. The fonts themselves are commercial products and are not part of this repository.
