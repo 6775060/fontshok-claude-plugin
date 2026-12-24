@@ -1,6 +1,6 @@
 {
   "name": "fontshok-typography",
-  "version": "0.4.2",
+  "version": "0.5.0",
   "description": "Typography advice with FontShok fonts, specialised in Hebrew and Hebrew-Latin projects. Recommends fonts, builds a type system, and shows your own text live in the real font inside the conversation.",
   "author": { "name": "FontShok", "url": "https://fontshok.co.il" },
   "homepage": "https://fontshok.co.il",

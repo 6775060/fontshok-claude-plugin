@@ -21,7 +21,7 @@ In Claude (web and desktop): add the connector under Settings, Plugins, "Add cus
 
 ## What is inside
 - A skill (`skills/fontshok-typography`): the typographic method, Hebrew typography rules, and a verified card for each font.
-- A connector to the FontShok preview server, with two read-only tools: `fontshok_preview` (a headline or paragraph) and `fontshok_page_preview` (a whole page).
+- A connector to the FontShok preview server, with three read-only tools: `fontshok_preview` (a headline or paragraph), `fontshok_page_preview` (a whole page) and `fontshok_font_info` (verified facts about each font).
 
 ## Try
 - "אני בונה אתר למשרד רואי חשבון צעיר. איזה פונט מתאים?"
