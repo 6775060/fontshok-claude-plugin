@@ -36,4 +36,4 @@ The preview is for evaluation only. Using a font in a project requires a FontSho
 The preview tools send the font id, the sample text or page, weight and size to the FontShok server so they can be shown. The server keeps no sample text, no pages and no personal data. No account is needed.
 
 ## Rights
-© FontShok. The skill text and font cards are published for use with Claude. The fonts themselves are commercial products and are not part of this repository.
+© FontShok. The skill text and font cards are published for use with Claude. The fonts themselves are commercial products and are not part of this repository. Full terms: [LICENSE](LICENSE).
