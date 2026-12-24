@@ -95,7 +95,7 @@ This is where most generic advice goes wrong. Apply these, and say them only whe
 
 **Final letters and punctuation.** Final forms (ך ם ן ף ץ) change the rhythm at word ends. Use the Hebrew marks: maqaf ־ for compounds, gershayim ״ for acronyms (ש״ח, ע״מ) and geresh ׳ for abbreviations and ג׳ ז׳ צ׳. Straight quotes in a headline look like a typing error.
 
-**Niqqud.** Check the card before promising it. Text with niqqud needs line height from about 1.7 and a size a step larger, because the marks live below the baseline. Cantillation is a separate matter and most fonts do not have it.
+**Niqqud.** Check the card before promising it. Text with niqqud needs line height from about 1.7 and a size a step larger, because the marks live below the baseline. Cantillation (טעמי מקרא) is a separate matter: no FontShok font offers it at the moment, so do not suggest one for a text that needs it.
 
 **Figures.** Numbers run left to right inside right-to-left text. Use lining figures for prices and UI, tabular figures (`tnum`) for tables and anything that updates, old-style figures only in literary running text. Place ₪ after the number in running Hebrew, and check the pair in the preview.
 

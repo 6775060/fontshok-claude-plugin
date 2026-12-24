@@ -14,7 +14,7 @@ Font card · generated 22.12.2026 from the font files (Version 1.00). Do not add
 - 376 glyphs, 372 Unicode characters.
 - Hebrew: all 27 letters including final forms.
 - Niqqud: yes (20 marks, with mark positioning).
-- Cantillation marks (טעמי מקרא): yes, 30 of 31.
+- Cantillation marks (טעמי מקרא): no.
 - Latin: Basic Latin, Latin-1 (Western European).
 - No Cyrillic, Greek, Arabic.
 - ₪: yes. €: yes. Kerning: no.
