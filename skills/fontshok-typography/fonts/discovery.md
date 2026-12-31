@@ -47,4 +47,4 @@ Not the right choice (typographic judgment, not a catalog fact): a project that 
 
 ## Not in this card yet
 - Recommended minimum sizes and pairings with other FontShok fonts: not specified by FontShok yet. Use typographic judgment and say that it is judgment.
-- Prices: never state a price from memory. Send the user to the font page, which shows the current price.
+- Prices: only from the `fontshok_prices` tool. Without it, send the user to the font page.

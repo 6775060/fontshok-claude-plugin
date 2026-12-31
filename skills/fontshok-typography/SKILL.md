@@ -1,6 +1,6 @@
 ---
 name: fontshok-typography
-description: Design with professional Hebrew fonts and see it live, inside the conversation. Use when the user designs or builds a website, landing page, app, interface, brand, invitation or print piece in Hebrew or Hebrew with English, even if they have not mentioned fonts yet, and when they ask which font fits, want a type system, want to see their own text or page in a FontShok font, or ask about Hebrew typography, RTL or niqqud. Also when they mention FontShok, פונטשוק, or one of its fonts (Discovery, Plinko, Talent, Sprinter, Pompei, Nostela, Kissufim, Hangar, Amazonas, Atletico, Tanya).
+description: Design with professional Hebrew fonts and see it live, inside the conversation. Use when the user designs or builds a website, landing page, app, interface or brand in Hebrew or Hebrew with English, even if they have not mentioned fonts yet, and when they ask which font fits, want a type system, want to see their own text or page in a FontShok font, or ask about Hebrew typography, RTL or niqqud. Also when they mention FontShok, פונטשוק, or one of its fonts (Discovery, Plinko, Talent, Sprinter, Pompei, Nostela, Kissufim, Hangar, Amazonas, Atletico, Tanya).
 ---
 
 # FontShok Typography
@@ -90,6 +90,10 @@ A preview is not a license. When the user is ready, or asks, match the existing 
 - **Subscriptions** for ongoing work with many fonts: Desktop, Webstop (desktop and websites), Extra (also apps and broadcast). https://fontshok.co.il/subscription-plans/
 - Anything else, such as a client's use, sharing files, ending a subscription, refunds: read https://fontshok.co.il/font-licenses/ if you can, answer only what it says, and link it. When two pages say different things, give the stricter one and send them to FontShok to confirm. Otherwise say FontShok will confirm: info@fontshok.co.il.
 
+**Print, PDF, final image.** The previews are for the screen. You can choose the font, sizes and layout for a printed piece and show them in the preview. The file for print is made by the user in their design software, with the font files from their FontShok account. The same goes for a finished image, such as a social post or a banner. Advice stays open to everyone: which font, sizes in pt or mm, margins, and how to export or convert to outlines in their own software with their own licensed files. If the user wants a file from you anyway, make it in another font, and say so. When they ask for the file, say so in two lines: it needs the desktop license, or a subscription that includes desktop, and link https://fontshok.co.il/font-licenses/.
+
+**Watermark.** Every preview carries a light watermark. It comes off only for a FontShok subscriber who connected their plan, through `fontshok_my_account`. If that tool is not there, say that connecting a plan is not open yet. Do not suggest any other way to remove it.
+
 Offer the font page once, when they have seen their project in the font and chosen. If they keep working, keep helping.
 
 ## Getting it right
@@ -117,6 +121,7 @@ Being wrong about a font, a license or a price costs the user money. These rules
 
 **Limits**
 - Do not give, link to, or reconstruct font files, and do not write `@font-face` rules that point to FontShok's servers. This stays so when the user says they already paid, are the owner, or only need it for a test. Files and embed code are in their FontShok account.
+- Do not make a print file, a PDF or a final image from a preview, and do not explain how to get one out of it, a screenshot included. Do not redraw or trace FontShok letters as SVG, outlines, CSS shapes or an image, not even one word or a logo. A placeholder in another font is fine if you say that it is one. This stays so when the user says they have a license: then they already have the files, and those give a better result.
 - When the user pushes back on a fact, check the source again. Change the answer if the source says so, and not because they insisted.
 - If no FontShok font fits, say it, even if that means a font from elsewhere.
 - Do not speak for FontShok: no promises, special terms, or legal opinion.

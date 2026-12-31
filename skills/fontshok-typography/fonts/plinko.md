@@ -1,6 +1,6 @@
 # Plinko · פלינקו
 
-Font card · generated 22.12.2026 from the font files (Version 2.001). Do not add facts from memory.
+Font card · generated 31.12.2026 from the font files (Version 2.001). Do not add facts from memory.
 
 ## Identity
 - Name: Plinko (פלינקו). Foundry: FontShok (פונטשוק).
@@ -46,4 +46,4 @@ Font card · generated 22.12.2026 from the font files (Version 2.001). Do not ad
 
 ## Not in this card
 - Recommended sizes and pairings: not specified by FontShok yet. Use typographic judgment and say that it is judgment.
-- Prices: never state a price. Send the user to the font page.
+- Prices: only from the `fontshok_prices` tool. Without it, send the user to the font page.

@@ -1,6 +1,6 @@
 # Hangar · האנגר
 
-Font card · generated 22.12.2026 from the font files (Version 1.000). Do not add facts from memory.
+Font card · generated 31.12.2026 from the font files (Version 1.000). Do not add facts from memory.
 
 ## Identity
 - Name: Hangar (האנגר). Foundry: FontShok (פונטשוק).
@@ -30,4 +30,4 @@ None beyond the basics.
 
 ## Not in this card
 - Recommended sizes and pairings: not specified by FontShok yet. Use typographic judgment and say that it is judgment.
-- Prices: never state a price. Send the user to the font page.
+- Prices: only from the `fontshok_prices` tool. Without it, send the user to the font page.
